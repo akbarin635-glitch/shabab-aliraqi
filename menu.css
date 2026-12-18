@@ -1,0 +1,510 @@
+
+
+body{
+   background-image:url(background.webp);
+}
+#top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+    background: linear-gradient(#af0f62, #0dad48);
+}
+
+.top-food-item {
+  position: relative; /* مرجع قرارگیری نشان گرد فقط برای همین غذا */
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 4px;
+  border-radius: 999px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.top-food-item img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.top-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 50%;
+  background-color: #06f369;
+  color: #000;
+  font-size: 11px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+.product-card .product-image {
+    height: 210px !important;
+}
+
+
+.button-sending {
+    position: sticky;
+    right: 0;
+    z-index: 10;
+    flex-shrink: 0;
+}
+
+.line-1 {
+    position: sticky;
+    top: 0;
+    z-index:1000;
+  
+}
+
+.line {
+    border: 2px solid;
+    border-radius: 3px;
+    height: 55px;
+    width: 981px;
+ 
+  background-color:rgb(239, 235, 233);
+
+    
+}
+
+.cencel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cencel button {
+    transition: transform 0.50s ease;
+}
+
+.cencel button:hover {
+    background-color: #1f07ef;
+    color: #e9deda;
+    transform: translateY(-5px);
+}
+
+
+.line button {
+    background-color: rgb(234, 138, 22);
+    color: rgb(11, 11, 11);
+    font-size: xx-large;
+    height: 55px;
+    width: auto;
+    border: 1px solid rgb(222, 24, 110);
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.qabuli-section {
+    scroll-margin-top: 143px;
+}
+
+.cambu-section {
+    scroll-margin-top: 190px;
+}
+
+.bargur-section {
+    scroll-margin-top: 143px;
+}
+
+.drink {
+    scroll-margin-top: 143px;
+}
+
+/* منوی دسته بندی غذاها */
+
+/* هر کارت منو */
+.food-menu {
+    display: flex;
+    gap: 12px;
+    width: 90%;
+    height: 110px;
+    padding: 2px;
+    margin: auto;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+
+}
+
+.food-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #0d0d0d;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 18px;
+    transition: 0.3s;
+    flex-shrink: 0;
+    width: 120px;
+    height: 100px;
+}
+
+/* آیکون غذا */
+
+.food-icon {
+ 
+    width: 30px;
+    height: auto;
+}
+
+/* دسته بندی انتخاب شده */
+.food-item.active {
+    background-color: #47291d;
+    color: white;
+}
+
+/* هنگام رفتن موس روی کارت */
+.food-item:hover {
+    background-color: #654132;
+    color: #e9deda;
+    transform: translateY(-4px);
+}
+
+/* بخش اصلی محصولات */
+.our-font{
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+}
+.products {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+}
+
+/* کارت محصول */
+.product-card {
+    background-color: #5a5252;
+    border-radius: 25px;
+    overflow: hidden;
+    text-align: center;
+    position: relative;
+    height: 315px;
+    width: 210px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 1;
+   
+}
+
+/* قسمت عکس محصول */
+.product-image {
+    position: relative;
+    background: linear-gradient(#aca3a3, #151515);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 175px;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.product-image p {
+    position: absolute;
+    opacity: 0;
+}
+
+.product-card:hover p {
+    opacity: 1;
+}
+
+.product-image img {
+    width: 170px;
+    height: 195px;
+    object-fit: contain;
+}
+
+/* اطلاعات محصول */
+.product-info {
+    padding: 8px 14px 12px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.product-info h3 {
+    color: white;
+    font-size: 20px;
+    margin: auto;
+}
+
+/* قیمت ها */
+.prices {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    color:rgb(6, 245, 6);
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px;
+}
+.buttons{
+    display: flex;
+   gap: 15px;
+   align-items: center;
+   justify-content: space-between;
+   margin-top: 30px;
+  
+  
+}
+.buttons button{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+     background: linear-gradient(#af0f62, #0dad48);
+   color:rgb(36, 33, 33);
+   width: 70px;
+   height: 33px;
+   border:0px solid;
+   border-radius:15px ;
+   font-size:x-large;
+   cursor: pointer;
+   
+}
+
+.img-button{
+    width: 24px;
+    height :24px;
+    }
+/* دکمه افزودن */
+.add-btn {
+    background-color: #d75519;
+    color: white;
+    border: 1px;
+    border-radius: 30px;
+    width: 145px;
+    height: 38px;
+    font-weight: bolder;
+    line-height: 1;
+    cursor: pointer;
+    margin-top: 17px;
+    font-size: larger;
+}
+.text-phone{
+    display: none;
+}
+
+/* ================= حالت موبایل ================= */
+@media (max-width: 768px) {
+    
+   
+ body{
+   background-image:url(background.webp);
+}
+
+ 
+    .top-bar {
+        gap: 14px;
+        padding: 8px 10px;
+    }
+
+    .top-bar:not(:has(:not(button)))::before {
+        font-size: 12px;
+        width: 85%;
+        text-align: center;
+    }
+
+    .line {
+        width: 100%;
+        max-width: 100%;
+        height: 70px;
+        min-height: 48px;
+        box-sizing: border-box;
+    }
+
+    .line button {
+        top: auto;
+        left: auto;
+        bottom: auto;
+        right: 0px;
+        font-size: 25px;
+        width: auto;
+        background-color: #06f369;
+        height: 50px;
+        border-radius: 6px;
+    }
+    .food-menu {
+        width: 100%;
+        height: auto;
+        gap: 8px;
+        padding: 8px 10px;
+        box-sizing: border-box;
+    }
+
+    .food-item {
+        width: 82px;
+        height: 78px;
+        border-radius: 14px;
+        font-size: 12px;
+    }
+
+    .food-icon {
+        font-size: 26px;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        padding:auto;
+        margin: auto;
+        width: 100%;
+        height:auto;
+        box-sizing: border-box;
+    }
+
+    .product-card {
+        display: flex;
+        flex-direction: row;
+        direction: ltr;
+        align-items: center;
+        justify-content: space-between;
+       
+        width: 100%;
+        height:auto;
+        min-height: 115px;
+        border-radius: 18px;
+        padding:20px;
+        box-sizing: border-box;
+    }
+
+    /* عکس در سمت راست */
+    .product-card .product-image {
+        order: 2;
+        width: 105px !important;
+        height: 95px !important;
+        border-radius: 14px;
+        flex-shrink: 0;
+    }
+
+    .product-image img {
+        width: 85px;
+        height: 85px;
+        object-fit: contain;
+    }
+
+    /* متن توضیحی از روی عکس برداشته شود */
+    .product-card .product-image p,
+    .product-card:hover .product-image p {
+        display: none;
+    }
+
+    /* اطلاعات غذا در سمت چپ */
+    .product-card .product-info {
+        order: 1;
+        direction: rtl;
+        flex: 1;
+        align-items: flex-start;
+        justify-content: center;
+        text-align: right;
+        padding: 4px 12px;
+        gap: 6px;
+    }
+
+    .product-info h3 {
+        position: absolute;
+        top: 9px;
+        bottom:auto;
+        right: auto;
+        left: auto;
+        font-size: 17px;
+        margin: 0;
+    }
+
+    /* نمایش متن توضیحی زیر اسم غذا در موبایل */
+
+
+.text-phone {
+        display: block;
+        position: static;
+        opacity: 1;
+        font-size: 12px;
+        line-height: 1.4;
+        color: #e5e5e5;
+    }
+
+
+
+
+   
+    .prices {
+        position:absolute ;
+        justify-content: flex-start;
+        gap: 10px;
+        font-size: 15px;
+        right: auto;
+     margin-top: 29px;
+     bottom:auto;
+        top: 55px;
+        left: 7px;
+    }
+
+    .add-btn {
+        position: absolute;
+        bottom: 0px;  /* فاصله تا لبه پایین کارت؛ برای نزدیک‌تر شدن به لبه، مثلاً 4px یا 6px بدهید */
+        left: 2px;    /* فاصله از سمت چپ کارت */
+        right: auto;
+        top: auto;
+        width: 90px;
+        height: 32px;
+        font-size: 20px;
+        border-radius: 20px;
+    }
+    .buttons{
+        position:absolute;
+         bottom:0%;
+         left: 5px;
+        right: auto;
+        top: auto;
+       gap: 5px;
+        
+        
+}
+.buttons button{
+font-size: 20px;
+color: white;
+width: 40px;
+height:25px;
+border-radius: 5px;
+cursor: pointer; 
+
+}
+
+.img-button{
+    width: 40%;
+    height :18px;
+    }
+}

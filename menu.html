@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منو</title>
+    <link rel="stylesheet"href="menu.css">
+    
+</head>
+<body>
+
+    <div class="line-1">
+
+<div class="line">
+    
+     <div id="top-bar" class="top-bar">
+         <!-- دکمه باز کردن پنجره -->
+       
+         <button onclick="document.getElementById('orderDialog').showModal()" class="button-sending">ارسال سفارش</button>
+         
+       
+<!-- پنجره پاپ‌آپ -->
+<dialog id="orderDialog" style="border: none; border-radius: 10px; padding: 20px; width: 300px; direction: rtl;">
+  <form id="orderForm" method="dialog">
+    <h3 >مجموع قمت غذای شما :  <span id="total" style="color: rgb(30, 0, 255)">0</span></h3>
+
+    <label>نام و نام خانوادگی:</label><br>
+    <input type="text" id="waName" required style="width: 100%; margin-bottom: 10px; padding: 5px;"><br>
+
+    <label>شماره تماس:</label><br>
+    <input type="tel" id="waPhone" required style="width: 100%; margin-bottom: 10px; padding: 5px;"><br>
+
+    <label>آدرس دقیق:</label><br>
+    <textarea id="waAddress" required rows="2" style="width: 100%; margin-bottom: 15px; padding: 5px;"></textarea><br>
+   
+
+
+    <div class="cencel">
+         <button type="submit">تایید</button>
+  
+  
+          <button type="button" onclick="document.getElementById('orderDialog').close()">انصراف</button>
+  </div>
+  </form>
+</dialog>
+
+  </div>
+    
+</div>
+
+
+<!-- منوی دسته بندی غذاها -->
+<div class="food-menu">
+
+    <a href="#bargur-section" class="food-item">
+        <img src="spasific.webp" class="food-icon">
+         <span>برگر</span>
+
+    </a>
+    <a href="#" class="food-item">
+        <img  src="kambuu.webp" class="food-icon" >
+        <span>سوخاری</span>
+    </a>
+
+    <a href="#qabuli-section" class="food-item">
+        <img src="kabuli.webp" class="food-icon">
+        <span>قابلی</span>
+    </a>
+
+    <a href="#" class="food-item">
+        <img src="burger.webp" class="food-icon">
+        <span>گص ها</span>
+    </a>
+
+
+    <a href="#" class="food-item">
+        <img src="pizza.webp" class="food-icon">
+        <span>پیتزا ۲۳ سانتی</span>
+    </a>
+
+    <a href="#" class="food-item">
+        <img src="pizza.webp" class="food-icon">
+        <span>پیتزا ۳۰ سانتی</span>
+    </a>
+
+    <a href="#cambu-section" class="food-item">
+        <img src="kambu.webp" class="food-icon">
+        <span>کمبو</span>
+    </a>
+
+    <a href="#" class="food-item">
+        <img src="kabebb.webp" class="food-icon">
+        <span>کباب ها</span>
+    </a>
+
+    <a href="#drink-section" class="food-item">
+        <img src="apple.webp" class="food-icon">
+        <span>نوشیدنی ها</span>
+    </a>
+
+</div>
+</div>
+
+<!-- بخش کارت های محصولات -->
+ <section id="cambu-section" class="cambu-section">
+    
+<div class="products">
+
+    <!-- کارت اول -->
+    <div class="product-card">
+
+        <div class="product-image">
+            <img src="kambuu.webp">
+         <p>کمبو با شیر چکه قیماق روغن زرد اب قابلی سه نفره گوشت مرغ  ؛پیتزای ۴۵سانتی باتمام مخلتات شات</p>
+          </div>
+          
+        <div class="product-info">
+            <h3>کمبو فیتکس</h3>
+           <p class="text-phone"> با شیر چکه قیماق روغن زرد اب قابلی سه نفره</p>
+            <div class="prices">
+               
+                <span>5000 دینار</span>
+            </div>
+ 
+         
+               <div class="buttons">
+            <button data-food="کمبو" data-img="kambuu.webp" class="add" data-id="food1" >+</button>
+           <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button class="remove" data-id="food"><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+       
+    </div>
+
+    <!-- کارت دوم -->
+    <div class="product-card">
+        <div class="product-image">
+            <img src="kambu.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>کمبو فود</h3>
+
+            <div class="prices">
+               
+                <span>9000 دینار</span>
+            </div>
+
+         
+               <div class="buttons">
+            <button data-food="کمبو" data-img="kambu.webp" class="add" data-id="food2">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+    <!-- کارت سوم -->
+    <div class="product-card">
+        <div class="product-image">
+           
+            <img src="kamboo.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>کمبو رویال</h3>
+
+            <div class="prices">
+              
+                <span>7000 دینار</span>
+            </div>
+
+               <div class="buttons">
+            <button data-food="کمبو" data-img="kamboo.webp"  class="add" data-id="food3">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+    <!-- کارت چهارم -->
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="kambo.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>کمبو فمیلی</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+          
+               <div class="buttons">
+            <button data-food="کمبو" data-img="kambo.webp"  class="add" data-id="food4">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<!--بخش قابلی-->
+<section id="qabuli-section" class="qabuli-section">
+<p class="our-font">قابلی ها</p>
+
+<div class="products">
+
+    <!--کارت اول-->
+
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="kabuliii.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>قابلی ازبکی</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+               <div class="buttons">
+            <button  data-food="قابلی ازبکی" data-img="kabuliii.webp"  class="add" data-id="food5">+</button>
+               <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+         
+               </div>
+          
+        </div>
+    </div>
+
+<!--کارت دوم-->
+
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="kabulii.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>قابلی مخصوص</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+               <div class="buttons">
+            <button data-food="قابلی مخصوص" data-img="kabulii.webp"  class="add" data-id="food6">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+ <!--کارت سوم-->
+ 
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="kabuli.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>قابلی شامه</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+            
+               <div class="buttons">
+            <button data-food="قابلی شامه"   data-img="kabuli.webp"  class="add" data-id="food7">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+<!--کارت چهارم-->
+
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="kabuli.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>قابلی افغانی</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+               <div class="buttons">
+             <button data-food="قابلی افغانی" data-img="kabuli.webp"  class="add" data-id="food8">+</button>
+               <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<section id="bargur-section" class="bargur-section">
+<p class="our-font">انواع برگر</p>
+
+<!--بخش برگر ها-->
+<div class="products">
+<!--کارت اول-->
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="spasific.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>برگر مخصوص</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+               <div class="buttons">
+            <button data-food="برگر مخصوص" data-img="spasific.webp"  class="add" data-id="food9">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+    <!--کارت دوم-->
+
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="burgerr.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>چیس برگر</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+               <div class="buttons">
+            <button  data-food="چیس برگر" data-img="burgerr.webp"  class="add" data-id="food10">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+    <!--کارت سوم-->
+
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="buger.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>گص برگر</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+         
+               <div class="buttons">
+            <button  data-food="گص برگر" data-img="buger.webp"  class="add" data-id="food11">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+<!--کارت چهارم-->
+
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="buger.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>برگر شامه</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+           
+               <div class="buttons">
+            <button  data-food="برگرشامه" data-img="buger.webp"  class="add" data-id="food12">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+  </div>
+</section>
+<!--بخش نوشیدنی-->
+<section id="drink-section" class="drink">
+<p class="our-font">نوشیدنی ها</p>
+<div class="products">
+<!--کارت اول-->
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="apple.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>جوس سیب</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+               <div class="buttons">
+            <button data-food="جوس سیب" data-img="apple.webp"  class="add" data-id="food13">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+    <!--کارت دوم-->
+
+
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="dogh.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>دوغ افغانی</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+               <div class="buttons">
+            <button  data-food="دوغ افغانی" data-img="dogh.webp"  class="add" data-id="food14">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+<!--کارت سوم-->
+
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="pipcy.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>پیپ سی </h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+               <div class="buttons">
+            <button  data-food="پیپ سی" data-img="pipcy.webp"  class="add" data-id="food15">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+<!--کارت چهارم-->
+    <div class="product-card">
+        <div class="product-image">
+        
+            <img src="dugh.webp">
+        </div>
+
+        <div class="product-info">
+            <h3>دوغ مخصوص</h3>
+
+            <div class="prices">
+               
+                <span>4000 دینار</span>
+            </div>
+
+               <div class="buttons">
+            <button  data-food="دوغ مخصوص" data-img="dugh.webp"  class="add" data-id="food16">+</button>
+              <span class="count" style=" color:#06f369;; font-size: large;">0</span>
+             <button><img src="recycle-bin.webp" class="img-button"></button>
+               </div>
+        </div>
+    </div>
+
+</div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>

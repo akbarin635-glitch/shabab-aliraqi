@@ -1,0 +1,283 @@
+body{
+   background-image:url(background.webp);
+}
+.name {
+    color:white;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+}
+
+.text1 {
+    color: white;
+}
+
+.klik {
+    background-color: rgb(211, 12, 55);
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style:initial;
+    border: solid 2px rgb(121, 238, 4);
+    border-radius: 18px;
+    text-align: center;
+    padding: 5px;    
+    width: 150px;
+    height: 50px;
+    font-size: xx-large;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.font-imge {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2px;
+    width: 750px;
+    height: 250px;
+    padding: 5px;
+}
+
+.allfood {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.food {
+    display: flex;
+    width: 100px;
+    height: 110px;
+}
+
+.fontt {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.text3 {
+    color: rgb(250, 249, 249);
+}
+
+.text2 {
+    text-align: center;
+    font-size: x-large;
+    color: white;
+    text-decoration: underline 2px;
+    text-decoration-skip-ink: none;
+    text-underline-offset: 12px;
+}
+
+.pictures {
+    display: flex;
+    gap: 8px;
+    width: 800px;
+    padding: 12px;
+    margin: auto;
+    overflow-x: auto;
+    overflow-y: hidden;
+    height: 320px;
+    scrollbar-width: thin;
+    scroll-behavior: smooth;
+}
+
+.picture {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: 0;
+    width: 400px;
+    height: 320px;
+    cursor: pointer;
+}
+
+.picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.mous-ram {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+}
+.mous-card i {
+    color: #d90d47; /* قرمز روشن هم‌رنگ کادر (یا #ffffff برای سفید) */
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.mous-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    border: solid 2px rgb(9, 173, 100);
+    border-radius: 10px;
+    padding: 40px;
+    width: 120px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.mous-card img {
+    width: 30px;
+    height: 30px;
+}
+
+.mous-card p {
+    font-size: large;
+    color: white;
+}
+
+.mous-card:hover {
+    background-color: rgb(10, 71, 10);
+}
+
+.ican {
+    flex-direction: column;
+}
+
+.icann {
+    display: flex;
+    gap: 1%;
+    color: rgb(228, 210, 210);
+    font-size: large;
+}
+
+.ican img {
+    display: block;
+    padding: 12px;
+    width: 30px;
+    height: 30px;
+}
+
+.contuct-us{
+    display:flex;
+     gap: 70px;
+     margin: auto;
+     padding:auto;
+    background: linear-gradient(#aca3a3, #1c1a1a);
+    border: 3px solid rgb(201, 201, 39);
+    border-radius: 20px;
+    height: 50px;
+    width: 982px;
+    
+
+}
+
+.links{
+    display: flex;
+    gap: 70px;
+    color:white;
+}
+
+.links a{
+   
+    margin: auto;
+    padding:auto;
+    color:white;
+    text-decoration: underline 2px;
+    text-decoration-skip-ink: none;
+    text-underline-offset: 5px;
+    cursor: pointer;
+}
+
+
+/* تنظیمات مخصوص موبایل (بدون تغییر در ظاهر دسکتاپ) */
+@media (max-width: 768px) {
+body{
+   background-image:url(background.webp);
+}
+.klik {
+    background-color: rgb(211, 12, 55);
+    color: white;
+    border: solid 2px rgb(20, 209, 180);
+    border-radius: 18px;
+    text-align: center;
+    width: 50%;
+    height:auto;
+    padding: 1px;
+    font-size: xx-large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+}
+    .font-imge {
+        width: 100%;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .pictures {
+        width: 100%;
+        height: 220px;
+        box-sizing: border-box;
+    }
+
+    .picture {
+        width: 260px;
+        height: 190px;
+    }
+
+    .mous-ram {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 12px;
+    }
+
+    .mous-card {
+        width: 110px;
+        height: auto;
+        padding: 20px;
+    }
+
+    .icann {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+.contuct-us{
+    display:flex;
+    flex-wrap: wrap;
+     gap: 1px;
+     margin: auto;
+     padding:auto;
+    background: linear-gradient(#a69c9c, #0f0e0e);
+    border: 1px solid rgb(201, 201, 39);
+    border-radius: 20px;
+    height: auto;
+    width: 100%;
+   
+}
+
+.links{
+    display: flex;
+    gap: 5px;
+    margin:3px;
+color:rgb(245, 244, 244);
+flex-wrap: wrap;
+
+ 
+}
+
+.links a{
+display: flex;
+margin:3px;
+flex-wrap: wrap;
+color: white; 
+gap: 1px;
+text-decoration: underline 2px;
+text-decoration-skip-ink: none;
+text-underline-offset: 5px;
+
+}
+
+}
